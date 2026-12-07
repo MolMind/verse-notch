@@ -2,11 +2,11 @@
 
 [简体中文](README.md)
 
-VerseNotch is a native macOS menu bar music player that shows synced lyrics at the top of your screen.
+VerseNotch is a native macOS menu bar music player. It plays music in the app and keeps synced lyrics at the top of your screen.
 
 In an age of AI, VerseNotch may be copied quickly. The care that went into making it cannot.
 
-[Website](https://versenotch.com/en/) · [Mac App Store](https://apps.apple.com/app/versenotch/id0000000000) · [Quick start](#quick-start) · [Features](#features) · [Demos](#demos) · [Creating plugins](#creating-plugins)
+[Website](https://versenotch.com/en/) · [Download trial](https://versenotch.com/en/download) · [Quick start](#quick-start) · [Features](#features) · [Demos](#demos) · [Creating plugins](#creating-plugins)
 
 ![The VerseNotch lyric overlay showing album artwork, playback progress, and synced lyrics](assets/verse-notch-cover.png)
 
@@ -14,24 +14,47 @@ In an age of AI, VerseNotch may be copied quickly. The care that went into makin
 
 Put on a song you love while you do something you enjoy. Glance up to catch the line being sung, and hum along if you feel like it. It’s a small pleasure that can make an ordinary day a little brighter.
 
-VerseNotch keeps the lyrics at the top of the screen. With word-level timing, the lyrics light up as they’re sung. With line-level timing, they advance one line at a time. Some themes also offer holographic lyrics on the desktop. On displays without a notch, lyrics can appear just below the menu bar.
+VerseNotch keeps synced lyrics at the top of your screen and lets clicks pass through the overlay by default, so it never gets in the way. With word-level timing, the lyrics light up as they’re sung. With line-level timing, they advance one line at a time. Supported themes can switch to holographic lyrics on the desktop, and on displays without a notch, lyrics can appear just below the menu bar.
+
+Play music from local folders or your own Navidrome server, or connect NetEase Cloud Music, QQ Music, and Kugou Music through plugins. Lyric styles, overlay materials, preludes, music resonance, library layouts, and the app language can all be installed and changed as you like.
 
 ## Quick start
 
-1. On a Mac running **macOS 14 or later**, visit the [VerseNotch website](https://versenotch.com/en/) or open the [Mac App Store](https://apps.apple.com/app/versenotch/id0000000000).
-2. Install and open VerseNotch. In the player and playlists view, import local music or connect to Navidrome, then play a track.
-3. Open Appearance to choose a lyric theme and adjust the overlay size and material. The menu bar waveform still gives you playback controls after you close the main window.
+1. On a Mac running **macOS 14 or later**, [download the trial from the VerseNotch website](https://versenotch.com/en/download). Each Mac gets 7 days free, counted from the first online activation, and an internet connection is required at every launch.
+2. Open VerseNotch (the first launch prepares the default plugins). In the player and playlists view, import local music, connect to Navidrome, or sign in to an enabled music platform, then play a track.
+3. Open Appearance to choose a lyric style and adjust the overlay size and material. The menu bar waveform still gives you playback controls after you close the main window.
 
 ## Features
 
+### Lyrics and overlay
+
 | Feature | What you can do |
 | --- | --- |
-| Synced lyrics | Follow lyrics line by line or word by word at the top of your screen. Highlights stay at the current position when you pause. |
-| Notch overlay and holographic lyrics | Adjust the overlay width, height, material, and resonance. Switch supported themes to holographic mode. |
-| Local library and Navidrome | Import local music or browse and play music from a self-hosted Navidrome library. |
-| Local lyric files | Attach a UTF-8 LRC file or VerseNotch v1 JSON to the current track from the menu bar and adjust lyric timing. |
-| Lyric-style plugins | Import a `.vnplugin` lyric style in the plugin library, preview it, and apply it. |
-| App language | Version 0.2.5 defaults to Simplified Chinese. Enable English under Plugin Library → Built-in Plugins or import another language. |
+| Synced lyrics | Word-level lyrics light up as they’re sung; plain LRC advances line by line. Pausing or seeking keeps the highlight in the right place. |
+| Notch overlay | Lyrics float above all windows and pass clicks through by default, so your current app keeps focus. Move the pointer into the overlay for playback controls. |
+| Holographic lyrics | Supported themes can move lyrics onto the desktop. Displays without a notch can show them below the menu bar, and external displays can be enabled separately. |
+| Appearance | Three widths (520 / 640 / 740 pt), plus adjustable height, material, prelude, and music resonance. Lyrics keep updating with Reduce Motion on. |
+| Local lyrics and calibration | Attach UTF-8 LRC or VerseNotch v1 JSON to the current track, fine-tune timing per track, and switch between notch and holographic lyrics with a global shortcut. |
+
+### Music and library
+
+| Feature | What you can do |
+| --- | --- |
+| Local music | Drag in folders to import them recursively. Playlists are generated from directories, embedded artwork and lyrics are read, and moved files can be relocated without losing playlists or lyric bindings. |
+| Navidrome | Connect your own Navidrome server, sync the library, and stream the original audio without copying whole tracks into the app. |
+| Online platforms | Connect NetEase Cloud Music, QQ Music, and Kugou Music through plugins, then browse playlists, search, and play after signing in. |
+| Playback and queue | Sequential, shuffle, repeat queue, and repeat track; previous/next, seeking, system media keys, and menu bar controls. |
+| Search and library layouts | Search the current source by song, artist, or album. Besides the default library, you can install layouts such as Cover Wall. |
+| Online metadata | With the metadata plugins installed, fill in missing lyrics and artwork for local and Navidrome libraries while keeping manual bindings and embedded data. |
+| Cache management | Clear network artwork and online metadata separately while keeping accounts, libraries, and manually imported lyrics. |
+
+### Plugins and personalization
+
+| Feature | What you can do |
+| --- | --- |
+| Plugin library | Install from the Plugin Market, a `.vnplugin` file, or a share key; preview, update, and uninstall plugins. |
+| Lyric and overlay plugins | Change lyric styles, overlay materials, preludes, and music resonance, or apply a whole set of overlay settings with a window-style plugin. |
+| Library and language plugins | Install library layouts such as Cover Wall. The app includes Simplified Chinese and English, and you can import third-party language packs. |
 
 ## Demos
 
@@ -59,4 +82,4 @@ To translate the app interface, use the language plugin authoring skill to creat
 
 ## Releases
 
-VerseNotch is made by [MolMind](https://github.com/MolMind). Product information and documentation are available on the [VerseNotch website](https://versenotch.com/en/). Install and update the App Store edition through the Mac App Store.
+VerseNotch is made by [MolMind](https://github.com/MolMind). Product information and documentation are available on the [VerseNotch website](https://versenotch.com/en/). Download the trial from the [official download page](https://versenotch.com/en/download); when a new version is available, return to the same page to download the update.
