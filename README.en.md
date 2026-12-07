@@ -49,7 +49,7 @@ VerseNotch keeps the lyrics at the top of the screen. With word-level timing, th
 
 | Cover Wall | Default Library |
 | :---: | :---: |
-| ![Cover Wall arranges playlists in a draggable mosaic](assets/examples/cover-wall.jpg) | ![The default library displays playlists in a horizontal cover carousel](assets/examples/default-library.jpg) |
+| ![Cover Wall artwork from the official Plugin Market](assets/examples/cover-wall.webp) | ![The default library displays playlists in a horizontal cover carousel](assets/examples/default-library.jpg) |
 
 ## Creating plugins
 

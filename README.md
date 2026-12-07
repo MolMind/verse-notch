@@ -49,7 +49,7 @@ VerseNotch 把同步歌词放在屏幕顶部。带逐字时间的歌词会随演
 
 | 封面墙 | 默认模式 |
 | :---: | :---: |
-| ![封面墙将歌单排列成可拖动浏览的拼贴](assets/examples/cover-wall.jpg) | ![默认模式以横向封面卡片浏览歌单](assets/examples/default-library.jpg) |
+| ![封面墙的官网插件封面](assets/examples/cover-wall.webp) | ![默认模式以横向封面卡片浏览歌单](assets/examples/default-library.jpg) |
 
 ## 制作插件
 
