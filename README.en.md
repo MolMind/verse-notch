@@ -35,9 +35,21 @@ VerseNotch keeps the lyrics at the top of the screen. With word-level timing, th
 
 ## Demos
 
+### Lyric styles
+
 | Fish in a Sea of Stars | Phantom Thief's Corridor |
 | :---: | :---: |
 | ![Fish swimming past synced lyrics in the Mac notch overlay](assets/examples/star-sea.gif) | ![A thief silhouette swinging past red and black lyric cards in the Mac notch overlay](assets/examples/heist.gif) |
+
+| Leaping Letters | Lyric Drift |
+| :---: | :---: |
+| ![Leaping Letters animates individual characters in time with playback](assets/examples/leaping.gif) | ![Lyric Drift pans between scattered lines of synced lyrics](assets/examples/lyric-drift.gif) |
+
+### Library styles
+
+| Cover Wall | Default Library |
+| :---: | :---: |
+| ![Cover Wall arranges playlists in a draggable mosaic](assets/examples/cover-wall.jpg) | ![The default library displays playlists in a horizontal cover carousel](assets/examples/default-library.jpg) |
 
 ## Creating plugins
 

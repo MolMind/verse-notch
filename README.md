@@ -35,9 +35,21 @@ VerseNotch 把同步歌词放在屏幕顶部。带逐字时间的歌词会随演
 
 ## 示例
 
+### 歌词样式
+
 | 星海游鱼 | 怪盗回廊 |
 | :---: | :---: |
 | ![星海游鱼主题在 Mac 刘海浮窗中展示游鱼和逐字歌词](assets/examples/star-sea.gif) | ![怪盗回廊主题在 Mac 刘海浮窗中展示怪盗剪影和红黑歌词卡片](assets/examples/heist.gif) |
+
+| 跃字 | 歌词漫游 |
+| :---: | :---: |
+| ![跃字主题随播放进度让歌词逐字跃起](assets/examples/leaping.gif) | ![歌词漫游用镜头移动串起错落排列的歌词](assets/examples/lyric-drift.gif) |
+
+### 歌库样式
+
+| 封面墙 | 默认模式 |
+| :---: | :---: |
+| ![封面墙将歌单排列成可拖动浏览的拼贴](assets/examples/cover-wall.jpg) | ![默认模式以横向封面卡片浏览歌单](assets/examples/default-library.jpg) |
 
 ## 制作插件
 
