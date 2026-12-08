@@ -4,7 +4,7 @@
 
 VerseNotch 是一款原生 macOS 菜单栏音乐播放器。音乐在应用内播放，同步歌词显示在屏幕顶部。
 
-[官网](https://versenotch.com/) · [下载试用](https://versenotch.com/download) · [快速开始](#快速开始) · [主要功能](#主要功能) · [示例](#示例) · [制作插件](#制作插件)
+[官网](https://versenotch.com/) · [下载 Beta](https://versenotch.com/download?utm_source=github) · [快速开始](#快速开始) · [主要功能](#主要功能) · [示例](#示例) · [制作插件](#制作插件)
 
 ![VerseNotch 的歌词浮窗，显示专辑封面、播放进度和同步歌词](assets/verse-notch-cover.png)
 
@@ -18,7 +18,7 @@ VerseNotch 把同步歌词放在屏幕顶部，并默认让浮窗点击穿透，
 
 ## 快速开始
 
-1. 确认 Mac 运行 **macOS 14 或更高版本**，在[官网下载试用版](https://versenotch.com/download)。首次联网启动时自动开始 7 天免费试用，无需注册。
+1. 确认 Mac 运行 **macOS 14 或更高版本**，在[官网下载 0.5.0 Beta](https://versenotch.com/download?utm_source=github)。0.5.0 Beta 为 macOS 免费公开版，无需注册 VerseNotch 账号。
 2. 打开 VerseNotch（首次启动会准备默认插件），在「唱机与歌单」中导入本地音乐、连接 Navidrome，或登录已启用的音乐平台账号，然后选一首歌播放。
 3. 打开「外观」选择歌词样式、浮窗尺寸和材质。关闭主窗口后，仍可通过菜单栏的波形图标控制播放。
 
@@ -50,7 +50,7 @@ VerseNotch 把同步歌词放在屏幕顶部，并默认让浮窗点击穿透，
 
 | 功能 | 说明 |
 | --- | --- |
-| 插件库 | 从插件市场、`.vnplugin` 文件或分享 Key 安装；支持预览、更新和卸载。 |
+| 共创库 | 从共创中心、`.vnplugin` 文件或分享 Key 安装；支持预览、更新和卸载。 |
 | 歌词与浮窗插件 | 更换歌词样式、浮窗材质、前奏等待和音乐共振，也可以用浮窗样式插件一次套用一组浮窗设置。 |
 | 歌库与语言插件 | 安装封面墙等歌库布局；客户端内置简体中文和 English，也可导入第三方语言包。 |
 
@@ -58,26 +58,62 @@ VerseNotch 把同步歌词放在屏幕顶部，并默认让浮窗点击穿透，
 
 ### 歌词样式
 
-| 星海游鱼 | 怪盗回廊 |
-| :---: | :---: |
-| ![星海游鱼主题在 Mac 刘海浮窗中展示游鱼和逐字歌词](assets/examples/star-sea.gif) | ![怪盗回廊主题在 Mac 刘海浮窗中展示怪盗剪影和红黑歌词卡片](assets/examples/heist.gif) |
+#### 星海游鱼
 
-| 跃字 | 歌词漫游 |
-| :---: | :---: |
-| ![跃字主题随播放进度让歌词逐字跃起](assets/examples/leaping.gif) | ![歌词漫游用镜头移动串起错落排列的歌词](assets/examples/lyric-drift.gif) |
+![星海游鱼主题在 Mac 刘海浮窗中展示游鱼和逐字歌词](assets/examples/star-sea.gif)
+
+| 展示效果 | 使用入口 |
+| --- | --- |
+| 星海游鱼主题在 Mac 刘海浮窗中展示游鱼和逐字歌词 | 外观 |
+
+#### 怪盗回廊
+
+![怪盗回廊主题在 Mac 刘海浮窗中展示怪盗剪影和红黑歌词卡片](assets/examples/heist.gif)
+
+| 展示效果 | 使用入口 |
+| --- | --- |
+| 怪盗回廊主题在 Mac 刘海浮窗中展示怪盗剪影和红黑歌词卡片 | 外观 |
+
+#### 跃字
+
+![跃字主题随播放进度让歌词逐字跃起](assets/examples/leaping.gif)
+
+| 展示效果 | 使用入口 |
+| --- | --- |
+| 跃字主题随播放进度让歌词逐字跃起 | 外观 |
+
+#### 歌词漫游
+
+![歌词漫游用镜头移动串起错落排列的歌词](assets/examples/lyric-drift.gif)
+
+| 展示效果 | 使用入口 |
+| --- | --- |
+| 歌词漫游用镜头移动串起错落排列的歌词 | 外观 |
 
 ### 歌库样式
 
-| 封面墙 | 默认模式 |
-| :---: | :---: |
-| ![封面墙的官网插件封面](assets/examples/cover-wall.webp) | ![默认模式以横向封面卡片浏览歌单](assets/examples/default-library.jpg) |
+#### 封面墙
+
+![封面墙的官网插件封面](assets/examples/cover-wall.webp)
+
+| 展示效果 | 使用入口 |
+| --- | --- |
+| 封面墙的官网插件封面 | 共创库 |
+
+#### 默认模式
+
+![默认模式以横向封面卡片浏览歌单](assets/examples/default-library.jpg)
+
+| 展示效果 | 使用入口 |
+| --- | --- |
+| 默认模式以横向封面卡片浏览歌单 | 歌库 |
 
 ## 制作插件
 
-用[歌词样式制作技能](https://github.com/MolMind/verse-notch-skills/tree/lyric-style-v1.0.0/skills/versenotch-lyric-style)制作、校验和打包 `.vnplugin`。从[官网歌词样式文档](https://versenotch.com/docs/plugins/lyric-style)查看规则、兼容版本和投稿入口。公开技能目录还提供平台登录、歌词与封面获取、浮窗样式、播放顺序和音质调节的设计技能。 [VerseNotch 插件技能](https://github.com/MolMind/verse-notch-skills)
+用[歌词样式制作技能](https://github.com/MolMind/verse-notch-skills/tree/lyric-style-v1.0.0/skills/versenotch-lyric-style)制作、校验和打包 `.vnplugin`。从[官网歌词样式文档](https://versenotch.com/docs/plugins/lyric-style)查看制作规则、兼容版本和本地验证方法。公开技能目录还提供平台登录、歌词与封面获取、浮窗样式、播放顺序和音质调节的设计技能。 [VerseNotch 插件技能](https://github.com/MolMind/verse-notch-skills)
 
-要翻译客户端界面，可用语言插件制作技能生成 `.vnplugin`，安装后在插件库启用。 [语言插件制作技能](https://github.com/MolMind/verse-notch-skills/tree/main/skills/versenotch-language) · [语言插件文档](https://versenotch.com/docs/plugins/language)
+要翻译客户端界面，可用语言插件制作技能生成 `.vnplugin`，安装后在共创库启用。 [语言插件制作技能](https://github.com/MolMind/verse-notch-skills/tree/main/skills/versenotch-language) · [语言插件文档](https://versenotch.com/docs/plugins/language)
 
 ## 版本与发行
 
-VerseNotch 由 [MolMind](https://github.com/MolMind) 制作。产品介绍和使用文档见 [VerseNotch 官网](https://versenotch.com/)。Mac 版请从[官网下载试用版](https://versenotch.com/download)安装；有新版本时，也回到官网下载更新。
+VerseNotch 由 [MolMind](https://github.com/MolMind) 制作。产品介绍和使用文档见 [VerseNotch 官网](https://versenotch.com/)。Mac 版请从[官网下载 0.5.0 Beta](https://versenotch.com/download?utm_source=github)安装；有新版本时，也回到官网下载更新。

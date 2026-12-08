@@ -4,7 +4,7 @@
 
 VerseNotch is a native macOS menu bar music player. It plays music in the app and keeps synced lyrics at the top of your screen.
 
-[Website](https://versenotch.com/en/) · [Download trial](https://versenotch.com/en/download) · [Quick start](#quick-start) · [Features](#features) · [Demos](#demos) · [Creating plugins](#creating-plugins)
+[Website](https://versenotch.com/en/) · [Download Beta](https://versenotch.com/en/download?utm_source=github) · [Quick start](#quick-start) · [Features](#features) · [Demos](#demos) · [Creating plugins](#creating-plugins)
 
 ![The VerseNotch lyric overlay showing album artwork, playback progress, and synced lyrics](assets/verse-notch-cover.png)
 
@@ -18,7 +18,7 @@ Play music from local folders or your own Navidrome server, or connect NetEase C
 
 ## Quick start
 
-1. On a Mac running **macOS 14 or later**, [download the trial from the VerseNotch website](https://versenotch.com/en/download). The free 7-day trial starts automatically when you first launch online, with no account required.
+1. On a Mac running **macOS 14 or later**, [download VerseNotch 0.5.0 Beta](https://versenotch.com/en/download?utm_source=github). The public macOS Beta is free and requires no VerseNotch account.
 2. Open VerseNotch (the first launch prepares the default plugins). In the player and playlists view, import local music, connect to Navidrome, or sign in to an enabled music platform, then play a track.
 3. Open Appearance to choose a lyric style and adjust the overlay size and material. The menu bar waveform still gives you playback controls after you close the main window.
 
@@ -50,7 +50,7 @@ Play music from local folders or your own Navidrome server, or connect NetEase C
 
 | Feature | What you can do |
 | --- | --- |
-| Plugin library | Install from the Plugin Market, a `.vnplugin` file, or a share key; preview, update, and uninstall plugins. |
+| Plugin library | Install from the Co-Creation Center, a `.vnplugin` file, or a share key; preview, update, and uninstall plugins. |
 | Lyric and overlay plugins | Change lyric styles, overlay materials, preludes, and music resonance, or apply a whole set of overlay settings with a window-style plugin. |
 | Library and language plugins | Install library layouts such as Cover Wall. The app includes Simplified Chinese and English, and you can import third-party language packs. |
 
@@ -58,26 +58,62 @@ Play music from local folders or your own Navidrome server, or connect NetEase C
 
 ### Lyric styles
 
-| Fish in a Sea of Stars | Phantom Thief's Corridor |
-| :---: | :---: |
-| ![Fish swimming past synced lyrics in the Mac notch overlay](assets/examples/star-sea.gif) | ![A thief silhouette swinging past red and black lyric cards in the Mac notch overlay](assets/examples/heist.gif) |
+#### Fish in a Sea of Stars
 
-| Leaping Letters | Lyric Drift |
-| :---: | :---: |
-| ![Leaping Letters animates individual characters in time with playback](assets/examples/leaping.gif) | ![Lyric Drift pans between scattered lines of synced lyrics](assets/examples/lyric-drift.gif) |
+![Fish swimming past synced lyrics in the Mac notch overlay](assets/examples/star-sea.gif)
+
+| What to look for | Where to find it |
+| --- | --- |
+| Fish swimming past synced lyrics in the Mac notch overlay | Appearance |
+
+#### Phantom Thief's Corridor
+
+![A thief silhouette swinging past red and black lyric cards in the Mac notch overlay](assets/examples/heist.gif)
+
+| What to look for | Where to find it |
+| --- | --- |
+| A thief silhouette swinging past red and black lyric cards in the Mac notch overlay | Appearance |
+
+#### Leaping Letters
+
+![Leaping Letters animates individual characters in time with playback](assets/examples/leaping.gif)
+
+| What to look for | Where to find it |
+| --- | --- |
+| Leaping Letters animates individual characters in time with playback | Appearance |
+
+#### Lyric Drift
+
+![Lyric Drift pans between scattered lines of synced lyrics](assets/examples/lyric-drift.gif)
+
+| What to look for | Where to find it |
+| --- | --- |
+| Lyric Drift pans between scattered lines of synced lyrics | Appearance |
 
 ### Library styles
 
-| Cover Wall | Default Library |
-| :---: | :---: |
-| ![Cover Wall artwork from the official Plugin Market](assets/examples/cover-wall.webp) | ![The default library displays playlists in a horizontal cover carousel](assets/examples/default-library.jpg) |
+#### Cover Wall
+
+![Cover Wall artwork from the official Co-Creation Center](assets/examples/cover-wall.webp)
+
+| What to look for | Where to find it |
+| --- | --- |
+| Cover Wall artwork from the official Co-Creation Center | Co-Creation Library |
+
+#### Default Library
+
+![The default library displays playlists in a horizontal cover carousel](assets/examples/default-library.jpg)
+
+| What to look for | Where to find it |
+| --- | --- |
+| The default library displays playlists in a horizontal cover carousel | Library |
 
 ## Creating plugins
 
 Use the [lyric-style authoring skill](https://github.com/MolMind/verse-notch-skills/tree/lyric-style-v1.0.0/skills/versenotch-lyric-style) to create, validate, and package a `.vnplugin` file. The [lyric-style documentation](https://versenotch.com/en/docs/plugins/lyric-style) covers package rules, compatibility, and where to upload plugins. The [VerseNotch plugin skills repository](https://github.com/MolMind/verse-notch-skills) also provides design guides for music service login, lyrics and artwork retrieval, overlay styles, playback order, and audio presets.
 
-To translate the app interface, use the language plugin authoring skill to create a `.vnplugin` package, then install and enable it in the Plugin Library. [Language plugin authoring skill](https://github.com/MolMind/verse-notch-skills/tree/main/skills/versenotch-language) · [Language plugin documentation](https://versenotch.com/en/docs/plugins/language)
+To translate the app interface, use the language plugin authoring skill to create a `.vnplugin` package, then install and enable it in the Co-Creation Library. [Language plugin authoring skill](https://github.com/MolMind/verse-notch-skills/tree/main/skills/versenotch-language) · [Language plugin documentation](https://versenotch.com/en/docs/plugins/language)
 
 ## Releases
 
-VerseNotch is made by [MolMind](https://github.com/MolMind). Product information and documentation are available on the [VerseNotch website](https://versenotch.com/en/). Download the trial from the [official download page](https://versenotch.com/en/download); when a new version is available, return to the same page to download the update.
+VerseNotch is made by [MolMind](https://github.com/MolMind). Product information and documentation are available on the [VerseNotch website](https://versenotch.com/en/). Download the free Beta from the [official download page](https://versenotch.com/en/download?utm_source=github); when a new version is available, return to the same page to download the update.
