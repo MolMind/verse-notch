@@ -62,33 +62,19 @@ Play music from local folders or your own Navidrome server, or connect NetEase C
 
 ![Fish swimming past synced lyrics in the Mac notch overlay](assets/examples/star-sea.gif)
 
-| What to look for | Where to find it |
-| --- | --- |
-| Fish swimming past synced lyrics in the Mac notch overlay | Appearance |
-
-#### Phantom Thief's Corridor
-
-![A thief silhouette swinging past red and black lyric cards in the Mac notch overlay](assets/examples/heist.gif)
-
-| What to look for | Where to find it |
-| --- | --- |
-| A thief silhouette swinging past red and black lyric cards in the Mac notch overlay | Appearance |
+<sub>Fish swimming past synced lyrics in the Mac notch overlay</sub>
 
 #### Leaping Letters
 
 ![Leaping Letters animates individual characters in time with playback](assets/examples/leaping.gif)
 
-| What to look for | Where to find it |
-| --- | --- |
-| Leaping Letters animates individual characters in time with playback | Appearance |
+<sub>Leaping Letters animates individual characters in time with playback</sub>
 
 #### Lyric Drift
 
 ![Lyric Drift pans between scattered lines of synced lyrics](assets/examples/lyric-drift.gif)
 
-| What to look for | Where to find it |
-| --- | --- |
-| Lyric Drift pans between scattered lines of synced lyrics | Appearance |
+<sub>Lyric Drift pans between scattered lines of synced lyrics</sub>
 
 ### Library styles
 
@@ -96,17 +82,7 @@ Play music from local folders or your own Navidrome server, or connect NetEase C
 
 ![Cover Wall artwork from the official Co-Creation Center](assets/examples/cover-wall.webp)
 
-| What to look for | Where to find it |
-| --- | --- |
-| Cover Wall artwork from the official Co-Creation Center | Co-Creation Library |
-
-#### Default Library
-
-![The default library displays playlists in a horizontal cover carousel](assets/examples/default-library.jpg)
-
-| What to look for | Where to find it |
-| --- | --- |
-| The default library displays playlists in a horizontal cover carousel | Library |
+<sub>Cover Wall artwork from the official Co-Creation Center</sub>
 
 ## Creating plugins
 
