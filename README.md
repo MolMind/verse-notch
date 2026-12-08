@@ -82,7 +82,7 @@ VerseNotch 把同步歌词放在屏幕顶部，并默认让浮窗点击穿透，
 
 ![封面墙的官网插件封面](assets/examples/cover-wall.webp)
 
-<sub>封面墙的官网插件封面</sub>
+<sub>专辑封面铺成可滚动的曲库墙。</sub>
 
 ## 制作插件
 

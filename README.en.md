@@ -82,7 +82,7 @@ Play music from local folders or your own Navidrome server, or connect NetEase C
 
 ![Cover Wall artwork from the official Co-Creation Center](assets/examples/cover-wall.webp)
 
-<sub>Cover Wall artwork from the official Co-Creation Center</sub>
+<sub>Album artwork fills a scrollable wall for browsing the library.</sub>
 
 ## Creating plugins
 
