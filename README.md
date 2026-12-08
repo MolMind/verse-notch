@@ -4,8 +4,6 @@
 
 VerseNotch 是一款原生 macOS 菜单栏音乐播放器。音乐在应用内播放，同步歌词显示在屏幕顶部。
 
-在 AI 盛行的时代，VerseNotch 或许很快会被复制，但做这款产品的用心，复制不了。
-
 [官网](https://versenotch.com/) · [下载试用](https://versenotch.com/download) · [快速开始](#快速开始) · [主要功能](#主要功能) · [示例](#示例) · [制作插件](#制作插件)
 
 ![VerseNotch 的歌词浮窗，显示专辑封面、播放进度和同步歌词](assets/verse-notch-cover.png)

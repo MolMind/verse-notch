@@ -4,8 +4,6 @@
 
 VerseNotch is a native macOS menu bar music player. It plays music in the app and keeps synced lyrics at the top of your screen.
 
-In an age of AI, VerseNotch may be copied quickly. The care that went into making it cannot.
-
 [Website](https://versenotch.com/en/) · [Download trial](https://versenotch.com/en/download) · [Quick start](#quick-start) · [Features](#features) · [Demos](#demos) · [Creating plugins](#creating-plugins)
 
 ![The VerseNotch lyric overlay showing album artwork, playback progress, and synced lyrics](assets/verse-notch-cover.png)
