@@ -20,7 +20,7 @@ Play music from local folders or your own Navidrome server, or connect NetEase C
 
 ## Quick start
 
-1. On a Mac running **macOS 14 or later**, [download the trial from the VerseNotch website](https://versenotch.com/en/download). Each Mac gets 7 days free, counted from the first online activation, and an internet connection is required at every launch.
+1. On a Mac running **macOS 14 or later**, [download the trial from the VerseNotch website](https://versenotch.com/en/download). The free 7-day trial starts when you first launch online, with no account required. If prompted to verify, complete the check in your browser and return to VerseNotch.
 2. Open VerseNotch (the first launch prepares the default plugins). In the player and playlists view, import local music, connect to Navidrome, or sign in to an enabled music platform, then play a track.
 3. Open Appearance to choose a lyric style and adjust the overlay size and material. The menu bar waveform still gives you playback controls after you close the main window.
 
